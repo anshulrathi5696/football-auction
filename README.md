@@ -1,2 +1,0 @@
-# football-auction
-football-auction
